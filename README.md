@@ -5,7 +5,7 @@
  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=16F70C&background=FFFFFF00&width=435&lines=¡Hola!+Soy+JonRave;Ingeniero+Informático;Me+encanta+programar;Creando+soluciones+innovadoras;Vamos+a+codear+juntos+🚀;" alt="Typing SVG" /></a>
 </p>
 
-- 🌍 Perú
+- 🌍 Perú 🇵🇪 | Viviendo en Chile 🇨🇱
 - 👨‍💻 Ingeniero Informático Graduado
 - 💡 Desarrollador apasionado por crear aplicaciones
 - 🎯 Especializado en mejorar continuamente mis habilidades
@@ -16,6 +16,11 @@
 ### 🌐 Conecta Conmigo
 - 📸 [Instagram](https://instagram.com/jonarave.97) - @jonrave.97
 - 💼 [LinkedIn](https://linkedin.com/in/jonathan-ramos-velasquez) - Jonathan Ramos Velasquez
+
+### 🗣️ Idiomas
+![Spanish](https://img.shields.io/badge/-Español-%23FFD700?style=flat&logo=es&logoColor=000000)
+![English](https://img.shields.io/badge/-English-%234169E1?style=flat&logo=us&logoColor=ffffff)
+![Portuguese](https://img.shields.io/badge/-Portugués-%23008000?style=flat&logo=pt&logoColor=ffffff)
 
 ### Tecnologias 🛠️
 ![Laravel](https://img.shields.io/badge/-Laravel-%23FF2D20?style=flat&logo=Laravel)
