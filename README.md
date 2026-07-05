@@ -61,3 +61,10 @@ Pronto estaré compartiendo mis proyectos aquí. ¡Mantente atento!### 🌱 Actu
 
 ### 🤝 Buscando
 Colaborar en proyectos open source y aprender de la comunidad dev
+
+---
+
+<p align="center">
+  <img src="https://media.giphy.com/media/MDJ9IbxxvDUQM/giphy.gif" alt=" width="100"/>
+</p>
+
