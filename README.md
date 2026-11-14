@@ -93,7 +93,7 @@
 ### 🤝 Conecta conmigo
 
 <p align="center">
-  <a href="https://instagram.com/jonarave.97"><img src="https://img.shields.io/badge/Instagram-1e1b33?style=for-the-badge&logo=instagram&logoColor=8e87ff" alt="Instagram"/></a>
+  <a href="https://instagram.com/jonrave.97"><img src="https://img.shields.io/badge/Instagram-1e1b33?style=for-the-badge&logo=instagram&logoColor=8e87ff" alt="Instagram"/></a>
   <a href="https://linkedin.com/in/jonathan-ramos-velasquez"><img src="https://img.shields.io/badge/LinkedIn-1e1b33?style=for-the-badge&logo=linkedin&logoColor=8e87ff" alt="LinkedIn"/></a>
 </p>
 
